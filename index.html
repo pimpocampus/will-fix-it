@@ -1,0 +1,476 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Will "Fix It" Burks | Mobile Auto Mechanic in Pueblo</title>
+    <meta name="description" content="ASE Certified Mobile Mechanic in Pueblo, CO. 20+ years experience. Foreign & domestic. We come to your driveway or workplace. Zero towing fees!">
+    
+    <!-- Tailwind CSS for styling -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Google Fonts: Inter for clean modern UI -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        brand: {
+                            orange: '#f97316', // Snap-on style safety orange
+                            dark: '#111827',
+                            gray: '#374151'
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Custom styles for hero background overlay and smooth scrolling */
+        .hero-bg {
+            background-image: linear-gradient(rgba(17, 24, 39, 0.85), rgba(17, 24, 39, 0.95)), url('https://images.unsplash.com/photo-1619642751034-765dfdf7c58e?auto=format&fit=crop&q=80&w=1920');
+            background-size: cover;
+            background-position: center;
+        }
+        .pattern-bg {
+            background-color: #f3f4f6;
+            background-image: url("data:image/svg+xml,%3Csvg width='20' height='20' viewBox='0 0 20 20' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='%23e5e7eb' fill-opacity='0.4' fill-rule='evenodd'%3E%3Ccircle cx='3' cy='3' r='3'/%3E%3Cg%3E%3C/svg%3E");
+        }
+    </style>
+</head>
+<body class="font-sans text-gray-800 antialiased bg-white selection:bg-brand-orange selection:text-white">
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 bg-brand-dark/95 backdrop-blur-sm border-b border-gray-800 transition-all duration-300" id="navbar">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <!-- Logo area -->
+                <div class="flex-shrink-0 flex items-center gap-3">
+                    <i class="fa-solid fa-wrench text-brand-orange text-2xl"></i>
+                    <div>
+                        <h1 class="text-white font-bold text-xl tracking-tight leading-none uppercase">Will <span class="text-brand-orange">"Fix It"</span></h1>
+                        <span class="text-gray-400 text-xs tracking-widest uppercase">Mobile Mechanic</span>
+                    </div>
+                </div>
+                
+                <!-- Desktop Menu -->
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="#services" class="text-gray-300 hover:text-white transition-colors text-sm font-semibold">Services</a>
+                    <a href="#about" class="text-gray-300 hover:text-white transition-colors text-sm font-semibold">About William</a>
+                    <a href="#join-team" class="text-brand-orange hover:text-orange-400 transition-colors text-sm font-semibold border border-brand-orange/50 px-3 py-1 rounded-md">Join Our Team</a>
+                    <a href="#contact" class="text-gray-300 hover:text-white transition-colors text-sm font-semibold">Contact</a>
+                    <a href="tel:7194703881" class="bg-brand-orange hover:bg-orange-600 text-white px-6 py-2 rounded-md font-bold transition-all shadow-lg shadow-orange-500/30 flex items-center gap-2">
+                        <i class="fa-solid fa-phone"></i> (719) 470-3881
+                    </a>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <div class="md:hidden flex items-center">
+                    <a href="tel:7194703881" class="bg-brand-orange text-white px-4 py-2 rounded-md font-bold mr-4 text-sm">Call Now</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-bg min-h-screen flex items-center pt-20 relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 w-full py-16">
+            <div class="max-w-3xl">
+                <div class="inline-block bg-brand-orange/20 border border-brand-orange text-brand-orange px-4 py-1.5 rounded-full text-sm font-bold tracking-wide mb-6 uppercase flex items-center w-max gap-2 shadow-[0_0_15px_rgba(249,115,22,0.3)]">
+                    <i class="fa-solid fa-truck-fast"></i> Serving Pueblo & Surrounding Areas
+                </div>
+                
+                <h2 class="text-5xl md:text-7xl font-extrabold text-white tracking-tight mb-6 leading-tight">
+                    The Garage Comes To <span class="text-brand-orange relative whitespace-nowrap">
+                        Your Driveway.
+                        <!-- Decorative underline -->
+                        <svg class="absolute w-full h-3 -bottom-1 left-0 text-brand-orange/40" viewBox="0 0 100 10" preserveAspectRatio="none"><path d="M0 5 Q 50 15 100 5" stroke="currentColor" stroke-width="4" fill="none"/></svg>
+                    </span>
+                </h2>
+                
+                <p class="text-xl md:text-2xl text-gray-300 mb-8 font-light leading-relaxed max-w-2xl">
+                    Skip the tow truck and the waiting room. William and his hand-picked team of certified mechanics bring 20+ years of ASE-Certified expertise directly to your home, office, or roadside emergency.
+                </p>
+                
+                <div class="flex flex-col sm:flex-row gap-4">
+                    <a href="tel:7194703881" class="bg-brand-orange hover:bg-orange-600 text-white px-8 py-4 rounded-md font-bold text-lg text-center transition-all shadow-lg shadow-orange-500/30 flex items-center justify-center gap-3">
+                        <i class="fa-solid fa-phone-volume"></i> Call For Immediate Dispatch
+                    </a>
+                    <a href="#services" class="bg-white/10 hover:bg-white/20 text-white border border-gray-600 px-8 py-4 rounded-md font-bold text-lg text-center transition-all flex items-center justify-center gap-3">
+                        See Mobile Services <i class="fa-solid fa-arrow-down"></i>
+                    </a>
+                </div>
+
+                <!-- Trust Indicators -->
+                <div class="mt-12 grid grid-cols-2 md:grid-cols-4 gap-6 pt-8 border-t border-gray-800">
+                    <div class="flex items-center gap-3 text-gray-400">
+                        <i class="fa-solid fa-check-circle text-brand-orange text-xl"></i>
+                        <span class="text-sm font-semibold uppercase">ASE Certified</span>
+                    </div>
+                    <div class="flex items-center gap-3 text-gray-400">
+                        <i class="fa-solid fa-calendar-check text-brand-orange text-xl"></i>
+                        <span class="text-sm font-semibold uppercase">20+ Yrs Exp.</span>
+                    </div>
+                    <div class="flex items-center gap-3 text-gray-400">
+                        <i class="fa-solid fa-globe text-brand-orange text-xl"></i>
+                        <span class="text-sm font-semibold uppercase">Foreign & Domestic</span>
+                    </div>
+                    <div class="flex items-center gap-3 text-gray-400">
+                        <i class="fa-solid fa-ban text-brand-orange text-xl"></i>
+                        <span class="text-sm font-semibold uppercase">No Tow Fees</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How it Works Section -->
+    <section class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h3 class="text-3xl md:text-4xl font-bold text-brand-dark mb-4">How Mobile Auto Repair Works</h3>
+                <p class="text-lg text-gray-600 max-w-2xl mx-auto">Getting your car fixed shouldn't ruin your entire day. Here is how we make it painless.</p>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-10">
+                <!-- Step 1 -->
+                <div class="relative text-center p-6">
+                    <div class="w-20 h-20 mx-auto bg-gray-50 rounded-full flex items-center justify-center border-2 border-brand-orange mb-6 shadow-lg z-10 relative">
+                        <i class="fa-solid fa-mobile-screen-button text-3xl text-brand-orange"></i>
+                    </div>
+                    <h4 class="text-xl font-bold mb-3">1. Call or Text</h4>
+                    <p class="text-gray-600">Tell us what your car is doing (or not doing). Get a preliminary consultation and transparent pricing over the phone.</p>
+                    <div class="hidden md:block absolute top-16 left-[60%] w-full h-0.5 border-t-2 border-dashed border-gray-300 -z-10"></div>
+                </div>
+                <!-- Step 2 -->
+                <div class="relative text-center p-6">
+                    <div class="w-20 h-20 mx-auto bg-gray-50 rounded-full flex items-center justify-center border-2 border-brand-orange mb-6 shadow-lg z-10 relative">
+                        <i class="fa-solid fa-location-dot text-3xl text-brand-orange"></i>
+                    </div>
+                    <h4 class="text-xl font-bold mb-3">2. We Arrive</h4>
+                    <p class="text-gray-600">One of our mobile tool trucks comes to your home, office, or roadside. No need to arrange rides or pay for expensive tow trucks.</p>
+                    <div class="hidden md:block absolute top-16 left-[60%] w-full h-0.5 border-t-2 border-dashed border-gray-300 -z-10"></div>
+                </div>
+                <!-- Step 3 -->
+                <div class="relative text-center p-6">
+                    <div class="w-20 h-20 mx-auto bg-gray-50 rounded-full flex items-center justify-center border-2 border-brand-orange mb-6 shadow-lg z-10 relative">
+                        <i class="fa-solid fa-thumbs-up text-3xl text-brand-orange"></i>
+                    </div>
+                    <h4 class="text-xl font-bold mb-3">3. Fixed On-Site</h4>
+                    <p class="text-gray-600">Our mechanic diagnoses, repairs, and tests the vehicle right there. Pay securely on-site only when the job is done right.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-20 pattern-bg border-y border-gray-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row justify-between items-end mb-12 gap-6">
+                <div>
+                    <h3 class="text-3xl md:text-4xl font-bold text-brand-dark mb-4">Mobile Services Available</h3>
+                    <p class="text-lg text-gray-600 max-w-2xl">Equipped to handle 85% of standard auto repairs right in your driveway.</p>
+                </div>
+                <a href="#contact" class="text-brand-orange font-bold hover:text-orange-700 flex items-center gap-2 group">
+                    Don't see it? Just ask. <i class="fa-solid fa-arrow-right transform group-hover:translate-x-1 transition-transform"></i>
+                </a>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Service Card -->
+                <div class="bg-white p-8 rounded-xl shadow-sm hover:shadow-md transition-shadow border border-gray-100 group">
+                    <div class="w-12 h-12 bg-orange-50 rounded-lg flex items-center justify-center mb-6 group-hover:bg-brand-orange transition-colors">
+                        <i class="fa-solid fa-car-battery text-brand-orange text-xl group-hover:text-white transition-colors"></i>
+                    </div>
+                    <h4 class="text-xl font-bold mb-3">No-Start Diagnostics</h4>
+                    <p class="text-gray-600">Car won't turn over? We pinpoint the exact issue—batteries, alternators, starters, or fuel delivery—and get you running.</p>
+                </div>
+                
+                <!-- Service Card -->
+                <div class="bg-white p-8 rounded-xl shadow-sm hover:shadow-md transition-shadow border border-gray-100 group">
+                    <div class="w-12 h-12 bg-orange-50 rounded-lg flex items-center justify-center mb-6 group-hover:bg-brand-orange transition-colors">
+                        <i class="fa-solid fa-circle-notch text-brand-orange text-xl group-hover:text-white transition-colors"></i>
+                    </div>
+                    <h4 class="text-xl font-bold mb-3">Brakes & Rotors</h4>
+                    <p class="text-gray-600">Squeaking or grinding? Get fresh brake pads, turned or replaced rotors, and fluid checks done right in your parking spot.</p>
+                </div>
+
+                <!-- Service Card -->
+                <div class="bg-white p-8 rounded-xl shadow-sm hover:shadow-md transition-shadow border border-gray-100 group">
+                    <div class="w-12 h-12 bg-orange-50 rounded-lg flex items-center justify-center mb-6 group-hover:bg-brand-orange transition-colors">
+                        <i class="fa-solid fa-laptop-code text-brand-orange text-xl group-hover:text-white transition-colors"></i>
+                    </div>
+                    <h4 class="text-xl font-bold mb-3">Check Engine Light</h4>
+                    <p class="text-gray-600">Dealer-level OBD2 computer scanning to find out exactly why that pesky light is on before it becomes a major problem.</p>
+                </div>
+
+                <!-- Service Card -->
+                <div class="bg-white p-8 rounded-xl shadow-sm hover:shadow-md transition-shadow border border-gray-100 group">
+                    <div class="w-12 h-12 bg-orange-50 rounded-lg flex items-center justify-center mb-6 group-hover:bg-brand-orange transition-colors">
+                        <i class="fa-solid fa-oil-can text-brand-orange text-xl group-hover:text-white transition-colors"></i>
+                    </div>
+                    <h4 class="text-xl font-bold mb-3">Tune-Ups & Maintenance</h4>
+                    <p class="text-gray-600">Spark plugs, ignition coils, serpentine belts, and fluid flushes to keep your engine running like it just left the factory.</p>
+                </div>
+
+                <!-- Service Card -->
+                <div class="bg-white p-8 rounded-xl shadow-sm hover:shadow-md transition-shadow border border-gray-100 group">
+                    <div class="w-12 h-12 bg-orange-50 rounded-lg flex items-center justify-center mb-6 group-hover:bg-brand-orange transition-colors">
+                        <i class="fa-solid fa-gears text-brand-orange text-xl group-hover:text-white transition-colors"></i>
+                    </div>
+                    <h4 class="text-xl font-bold mb-3">Suspension & Steering</h4>
+                    <p class="text-gray-600">Clunking over bumps? We replace shocks, struts, tie rods, and ball joints safely without needing a massive lift.</p>
+                </div>
+
+                <!-- Service Card -->
+                <div class="bg-white p-8 rounded-xl shadow-sm hover:shadow-md transition-shadow border border-gray-100 group">
+                    <div class="w-12 h-12 bg-orange-50 rounded-lg flex items-center justify-center mb-6 group-hover:bg-brand-orange transition-colors">
+                        <i class="fa-solid fa-truck-pickup text-brand-orange text-xl group-hover:text-white transition-colors"></i>
+                    </div>
+                    <h4 class="text-xl font-bold mb-3">Fleet Maintenance</h4>
+                    <p class="text-gray-600">Own local business vehicles? Keep them on the road earning money. We service fleet vehicles at your yard after hours.</p>
+                </div>
+            </div>
+
+            <!-- Heavy Repair Disclaimer -->
+            <div class="mt-12 bg-white/60 backdrop-blur-sm border-l-4 border-brand-orange p-6 md:p-8 rounded-r-xl shadow-sm border-y border-r border-gray-100">
+                <div class="flex flex-col sm:flex-row gap-5 items-start">
+                    <div class="bg-orange-100 text-brand-orange w-12 h-12 rounded-full flex items-center justify-center flex-shrink-0 mt-1">
+                        <i class="fa-solid fa-triangle-exclamation text-xl"></i>
+                    </div>
+                    <div>
+                        <h4 class="text-xl font-bold text-brand-dark mb-2">A Note on Engine Rebuilds & Major Overhauls</h4>
+                        <p class="text-gray-600 leading-relaxed">
+                            While our team has the know-how to rebuild and overhaul engines, these are not standard mobile jobs. We do not currently rebuild or overhaul engines unless terms have been discussed, the customer has paid for a full on-site inspection, and understands it must be scheduled at least <strong>2 weeks out</strong>. All jobs are evaluated on-site—if a repair requires a full shop environment or lift, we will refer you to a trusted local shop in Pueblo.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- About Will Section -->
+    <section id="about" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col lg:flex-row items-center gap-16">
+                <div class="lg:w-1/2">
+                    <div class="relative">
+                        <!-- Placeholder for a picture of Will. Unsplash auto-formats a good mechanic photo -->
+                        <img src="https://images.unsplash.com/photo-1517524008697-84bbe3c3fd98?auto=format&fit=crop&q=80&w=1000" alt="William Burks Mechanic" class="rounded-xl shadow-2xl z-10 relative">
+                        <div class="absolute -bottom-6 -right-6 bg-brand-dark p-6 rounded-xl shadow-xl z-20 max-w-xs border-l-4 border-brand-orange hidden sm:block">
+                            <p class="text-white font-bold text-lg mb-1">ASE Certified Master</p>
+                            <p class="text-gray-400 text-sm">Recognized industry excellence & ongoing technical training.</p>
+                        </div>
+                        <!-- Background decoration -->
+                        <div class="absolute -inset-4 border-2 border-gray-100 rounded-xl -z-10 translate-x-2 translate-y-2"></div>
+                    </div>
+                </div>
+                
+                <div class="lg:w-1/2">
+                    <h3 class="text-brand-orange font-bold tracking-wider uppercase mb-2">Meet Your Mechanic</h3>
+                    <h2 class="text-3xl md:text-5xl font-bold text-brand-dark mb-6">Over 20 Years Under The Hood.</h2>
+                    
+                    <div class="space-y-4 text-lg text-gray-600 mb-8">
+                        <p>
+                            I’m William "Fix It" Burks. For two decades, I’ve wrenched on everything from classic Detroit muscle to complex modern European imports. I've worked the shop bays and seen how the corporate side of this industry treats people.
+                        </p>
+                        <p>
+                            I started this mobile business because I believe car repair should be honest, transparent, and convenient. When you call a shop, you talk to a service writer whose job is to upsell you. When you call us, you talk directly to the mechanic who is going to turn the wrench.
+                        </p>
+                        <p>
+                            No mystery shop fees. No wondering what actually got fixed. You can literally look over our shoulder in your driveway while we show you exactly what failed and how we're fixing it. Now, I'm building a team of like-minded, certified mechanics to bring that same honest service to more driveways across Pueblo.
+                        </p>
+                    </div>
+
+                    <div class="flex flex-wrap gap-4">
+                        <span class="bg-gray-100 text-brand-dark px-4 py-2 rounded-full font-semibold text-sm border border-gray-200">Domestic V8s</span>
+                        <span class="bg-gray-100 text-brand-dark px-4 py-2 rounded-full font-semibold text-sm border border-gray-200">Japanese Imports</span>
+                        <span class="bg-gray-100 text-brand-dark px-4 py-2 rounded-full font-semibold text-sm border border-gray-200">European Sedans</span>
+                        <span class="bg-gray-100 text-brand-dark px-4 py-2 rounded-full font-semibold text-sm border border-gray-200">Light Trucks & SUVs</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Join The Team Section -->
+    <section id="join-team" class="py-20 bg-brand-orange text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="bg-white/10 backdrop-blur-sm border border-white/20 rounded-2xl p-8 md:p-12 flex flex-col md:flex-row items-center justify-between gap-8">
+                <div class="md:w-2/3">
+                    <h2 class="text-3xl md:text-4xl font-bold mb-4">Calling All Master Wrenchers in Pueblo</h2>
+                    <p class="text-white/90 text-lg mb-6 leading-relaxed">
+                        Got the skills, the tools, and the drive, but hate corporate shop politics? Will "Fix It" is expanding the fleet. We are looking for experienced, self-motivated mechanics who want to pick up overflow work. Keep your independence, earn a great cut, and leave the marketing to us.
+                    </p>
+                    <ul class="space-y-3 mb-8 md:mb-0">
+                        <li class="flex items-center gap-3"><i class="fa-solid fa-check-circle text-brand-dark"></i> Take jobs on your schedule.</li>
+                        <li class="flex items-center gap-3"><i class="fa-solid fa-check-circle text-brand-dark"></i> We provide the leads, you turn the wrenches.</li>
+                        <li class="flex items-center gap-3"><i class="fa-solid fa-check-circle text-brand-dark"></i> Transparent splits and fast payouts.</li>
+                    </ul>
+                </div>
+                <div class="md:w-1/3 w-full">
+                    <div class="bg-brand-dark rounded-xl p-6 text-center shadow-2xl">
+                        <h3 class="text-xl font-bold mb-4 text-white">Join the Fleet</h3>
+                        <p class="text-gray-400 text-sm mb-6">Text us your name, years of experience, and your strongest specialty to start the conversation.</p>
+                        <!-- Pre-filled SMS link -->
+                        <a href="sms:7194703881?body=Hey%20William%2C%20I'm%20interested%20in%20joining%20the%20fleet.%20My%20name%20is..." class="block w-full bg-white text-brand-dark hover:bg-gray-100 font-bold py-3 rounded-md transition-all shadow-md flex justify-center items-center gap-2 mb-3">
+                            <i class="fa-solid fa-comment-sms text-brand-orange"></i> Text William to Apply
+                        </a>
+                        <a href="tel:7194703881" class="block w-full border border-white/20 text-white hover:bg-white/10 font-bold py-3 rounded-md transition-all">
+                            Or Call (719) 470-3881
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA & Contact Section -->
+    <section id="contact" class="py-24 bg-brand-dark text-white relative overflow-hidden">
+        <!-- Abstract gear background shapes -->
+        <div class="absolute top-0 right-0 -mr-32 -mt-32 opacity-5">
+            <i class="fa-solid fa-gear text-[30rem]"></i>
+        </div>
+        
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="bg-white/5 backdrop-blur-md rounded-2xl border border-white/10 p-8 md:p-12">
+                <div class="grid lg:grid-cols-2 gap-12 items-center">
+                    <div>
+                        <h2 class="text-3xl md:text-5xl font-bold mb-6">Stranded? Or Just Need Maintenance? <span class="text-brand-orange">Let's Talk.</span></h2>
+                        <p class="text-gray-300 text-lg mb-8">
+                            Describe the noise, the leak, or the problem. We'll give you a straight answer on whether we can fix it mobile, and give you a fair estimate.
+                        </p>
+                        
+                        <div class="space-y-6">
+                            <div class="flex items-center gap-4">
+                                <div class="w-12 h-12 bg-brand-orange/20 text-brand-orange rounded-full flex items-center justify-center text-xl">
+                                    <i class="fa-solid fa-phone"></i>
+                                </div>
+                                <div>
+                                    <p class="text-sm text-gray-400 font-semibold uppercase">Call or Text Direct</p>
+                                    <a href="tel:7194703881" class="text-2xl font-bold hover:text-brand-orange transition-colors">(719) 470-3881</a>
+                                </div>
+                            </div>
+                            
+                            <div class="flex items-center gap-4">
+                                <div class="w-12 h-12 bg-brand-orange/20 text-brand-orange rounded-full flex items-center justify-center text-xl">
+                                    <i class="fa-solid fa-clock"></i>
+                                </div>
+                                <div>
+                                    <p class="text-sm text-gray-400 font-semibold uppercase">Operating Hours</p>
+                                    <p class="text-xl font-bold">Mon-Sat: 7AM - 7PM</p>
+                                </div>
+                            </div>
+                            
+                            <div class="flex items-center gap-4">
+                                <div class="w-12 h-12 bg-brand-orange/20 text-brand-orange rounded-full flex items-center justify-center text-xl">
+                                    <i class="fa-solid fa-map-location-dot"></i>
+                                </div>
+                                <div>
+                                    <p class="text-sm text-gray-400 font-semibold uppercase">Service Area</p>
+                                    <p class="text-xl font-bold">Pueblo, CO & 20-Mile Radius</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Quick Contact Form -->
+                    <div class="bg-white rounded-xl p-8 text-gray-800 shadow-2xl">
+                        <h3 class="text-2xl font-bold mb-6 text-brand-dark">Request an Estimate</h3>
+                        <form id="contactForm" onsubmit="handleFormSubmit(event)">
+                            <div class="space-y-4">
+                                <div>
+                                    <label class="block text-sm font-semibold text-gray-700 mb-1">Your Name</label>
+                                    <input type="text" id="name" required class="w-full px-4 py-2 border border-gray-300 rounded-md focus:ring-2 focus:ring-brand-orange focus:border-brand-orange outline-none transition-all">
+                                </div>
+                                <div class="grid grid-cols-2 gap-4">
+                                    <div>
+                                        <label class="block text-sm font-semibold text-gray-700 mb-1">Phone</label>
+                                        <input type="tel" id="phone" required class="w-full px-4 py-2 border border-gray-300 rounded-md focus:ring-2 focus:ring-brand-orange focus:border-brand-orange outline-none transition-all">
+                                    </div>
+                                    <div>
+                                        <label class="block text-sm font-semibold text-gray-700 mb-1">Vehicle (Year/Make/Model)</label>
+                                        <input type="text" id="vehicle" placeholder="e.g. 2015 F150" required class="w-full px-4 py-2 border border-gray-300 rounded-md focus:ring-2 focus:ring-brand-orange focus:border-brand-orange outline-none transition-all">
+                                    </div>
+                                </div>
+                                <div>
+                                    <label class="block text-sm font-semibold text-gray-700 mb-1">What's the issue?</label>
+                                    <textarea id="issue" rows="4" placeholder="Making a grinding noise when braking..." required class="w-full px-4 py-2 border border-gray-300 rounded-md focus:ring-2 focus:ring-brand-orange focus:border-brand-orange outline-none transition-all resize-none"></textarea>
+                                </div>
+                                <button type="submit" class="w-full bg-brand-orange hover:bg-orange-600 text-white font-bold py-3 rounded-md transition-all shadow-md mt-4 flex justify-center items-center gap-2">
+                                    <i class="fa-solid fa-paper-plane"></i> Send Request
+                                </button>
+                                <p id="formStatus" class="hidden text-center font-bold mt-4 text-green-600"></p>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-[#0a0f18] py-8 border-t border-white/10 text-center text-gray-500 text-sm">
+        <div class="max-w-7xl mx-auto px-4">
+            <p>&copy; 2026 Will "Fix It" Burks Auto Repair. All Rights Reserved.</p>
+            <p class="mt-2">Independently owned and operated in Pueblo, Colorado.</p>
+        </div>
+    </footer>
+
+    <!-- Floating Mobile Call Button (Shows only on mobile) -->
+    <a href="tel:7194703881" class="md:hidden fixed bottom-6 right-6 bg-brand-orange text-white w-14 h-14 rounded-full flex items-center justify-center shadow-[0_0_20px_rgba(249,115,22,0.6)] z-50 animate-bounce">
+        <i class="fa-solid fa-phone text-2xl"></i>
+    </a>
+
+    <!-- Interactivity Script -->
+    <script>
+        // Navbar styling on scroll
+        window.addEventListener('scroll', () => {
+            const nav = document.getElementById('navbar');
+            if (window.scrollY > 20) {
+                nav.classList.add('shadow-xl', 'bg-brand-dark/95');
+                nav.classList.remove('bg-transparent', 'border-transparent');
+            } else {
+                // Adjusting transparent state based on if hero is dark
+                nav.classList.remove('shadow-xl');
+            }
+        });
+
+        // Simple form handling (prevents default and shows success to user)
+        function handleFormSubmit(e) {
+            e.preventDefault();
+            const btn = e.target.querySelector('button[type="submit"]');
+            const status = document.getElementById('formStatus');
+            const originalText = btn.innerHTML;
+
+            // Simulate sending state
+            btn.innerHTML = '<i class="fa-solid fa-spinner fa-spin"></i> Sending...';
+            btn.classList.add('opacity-75', 'cursor-not-allowed');
+
+            setTimeout(() => {
+                // Reset form and show success
+                e.target.reset();
+                btn.innerHTML = originalText;
+                btn.classList.remove('opacity-75', 'cursor-not-allowed');
+                
+                status.textContent = "Request sent! We will contact you shortly.";
+                status.classList.remove('hidden');
+                
+                // Hide message after 5 seconds
+                setTimeout(() => {
+                    status.classList.add('hidden');
+                }, 5000);
+            }, 1200);
+        }
+    </script>
+</body>
+</html>

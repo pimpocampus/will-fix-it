@@ -97,7 +97,7 @@
                 </h2>
                 
                 <p class="text-xl md:text-2xl text-gray-300 mb-8 font-light leading-relaxed max-w-2xl">
-                    Skip the tow truck and the waiting room. William and his hand-picked team of certified mechanics bring 20+ years of ASE-Certified expertise directly to your home, office, or roadside emergency.
+                    Skip the tow truck and the waiting room. William and our hand-picked team of certified mechanics bring 20+ years of ASE-Certified expertise directly to your home, office, or roadside emergency.
                 </p>
                 
                 <div class="flex flex-col sm:flex-row gap-4">
@@ -423,6 +423,12 @@
         <div class="max-w-7xl mx-auto px-4">
             <p>&copy; 2026 Will "Fix It" Burks Auto Repair. All Rights Reserved.</p>
             <p class="mt-2">Independently owned and operated in Pueblo, Colorado.</p>
+            
+            <!-- Your Developer Watermark -->
+            <p class="mt-6 pt-4 border-t border-white/5 text-gray-600">
+                <i class="fa-solid fa-code text-brand-orange/70"></i> 
+                Website Engineered by <a href="#" class="text-gray-400 hover:text-brand-orange transition-colors font-semibold tracking-wide">King Vadi Digital</a>
+            </p>
         </div>
     </footer>
 
@@ -440,24 +446,21 @@
                 nav.classList.add('shadow-xl', 'bg-brand-dark/95');
                 nav.classList.remove('bg-transparent', 'border-transparent');
             } else {
-                // Adjusting transparent state based on if hero is dark
                 nav.classList.remove('shadow-xl');
             }
         });
 
-        // Simple form handling (prevents default and shows success to user)
+        // Simple form handling
         function handleFormSubmit(e) {
             e.preventDefault();
             const btn = e.target.querySelector('button[type="submit"]');
             const status = document.getElementById('formStatus');
             const originalText = btn.innerHTML;
 
-            // Simulate sending state
             btn.innerHTML = '<i class="fa-solid fa-spinner fa-spin"></i> Sending...';
             btn.classList.add('opacity-75', 'cursor-not-allowed');
 
             setTimeout(() => {
-                // Reset form and show success
                 e.target.reset();
                 btn.innerHTML = originalText;
                 btn.classList.remove('opacity-75', 'cursor-not-allowed');
@@ -465,7 +468,6 @@
                 status.textContent = "Request sent! We will contact you shortly.";
                 status.classList.remove('hidden');
                 
-                // Hide message after 5 seconds
                 setTimeout(() => {
                     status.classList.add('hidden');
                 }, 5000);
